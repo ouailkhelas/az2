@@ -109,16 +109,15 @@ All infrastructure was created manually using Azure Portal:
 ## 🚀 Deployment
 
 ### 🔹 Azure Portal (Main Method)
-
-1/All infrastructure was created manually using Azure Portal:
-2/Create Virtual Network
-3/Create Subnets (Web + Database)
-4/Deploy Storage Account
-5/Disable public network access
-6/Create Private Endpoint
-7/Auto-generate NIC
-8/Configure NSG rules
-9/Validate connectivity
+All infrastructure was created manually using Azure Portal:
+1/Create Virtual Network
+2/Create Subnets (Web + Database)
+3/Deploy Storage Account
+4/Disable public network access
+5/Create Private Endpoint
+6/Auto-generate NIC
+7/Configure NSG rules
+8/Validate connectivity
 
 ### 🔹 Final Step (Analysis Only)
 
